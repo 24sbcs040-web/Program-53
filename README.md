@@ -1,1 +1,12 @@
-# Program-53
+number = input("Enter a number:")
+x=int(number)%2
+if x == 0:
+    print("The number is Even ")
+else:
+    print(" The number is odd")
+
+OUTPUT
+
+Enter a number:18
+The number is Even 
+
